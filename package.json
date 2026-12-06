@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@iobroker/eslint-config": "^2.3.4",
-    "@tsconfig/node18": "^18.2.6",
+    "@tsconfig/node18": "^18.2.8",
     "@types/node": "^26.4.1",
     "typescript": "~5.9.3"
   },
